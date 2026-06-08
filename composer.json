@@ -1,0 +1,17 @@
+{
+    "name": "wppconnect/link-preview-php",
+    "description": "PHP version of the WPPConnect Link Preview API",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-gd": "*",
+        "ext-dom": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
